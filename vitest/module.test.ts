@@ -349,6 +349,7 @@ describe('HassPlatform', () => {
       discardConfigCategory: true,
       discardDiagnosticCategory: true,
       virtualControlLabel: 'Virtual',
+      invertCoverOpenClose: false,
       debug: true,
       unregisterOnShutdown: true,
     } as HomeAssistantPlatformConfig;
